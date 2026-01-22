@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Position Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #eee;
+      padding: 20px;
+    }
+    .section {
+      background: white;
+      padding: 20px;
+      margin-bottom: 40px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .title {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .card {
+      background: #7fe0ff;
+      padding: 30px;
+      border-radius: 15px;
+      display: inline-block;
+      position: relative;
+    }
+    .card.backend {
+      background: #7fa7ff;
+    }
+    .avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      position: absolute;
+      top: -40px;
+      left: 50%;
+      transform: translateX(-50%);
+      border: 3px solid white;
+    }
+    .icons {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+    .icons img {
+      width: 40px;
+      height: 40px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(6, 100px);
+      grid-auto-rows: 100px;
+      justify-content: center;
+      gap: 0;
+    }
+    .black { background: black; }
+    .yellow { background: yellow; }
+    .relative-demo {
+      position: relative;
+      width: 100%;
+      height: 200px;
+      background: url('space.jpg') center/cover no-repeat;
+    }
+    .tech-icons {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    .circle-box {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    .circle {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      opacity: 0.8;
+      position: relative;
+    }
+    .c-red { background: red; }
+    .c-green { background: green; }
+    .c-blue { background: blue; }
+    .z-demo {
+      display: flex;
+      justify-content: center;
+      gap: -40px;
+    }
+    .z-box {
+      width: 120px;
+      height: 120px;
+      position: absolute;
+      border-radius: 10px;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="section">
+    <div class="title">Position</div>
+    <div class="card">
+      <img src="avatar1.jpg" class="avatar" />
+      <h2>Frontend dasturchi</h2>
+      <div class="icons">
+        <img src="html.png" />
+        <img src="css.png" />
+        <img src="js.png" />
+        <img src="react.png" />
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="card backend">
+      <img src="avatar2.jpg" class="avatar" />
+      <h2>Backend dasturchi</h2>
+      <div class="icons">
+        <img src="html.png" />
+        <img src="css.png" />
+        <img src="js.png" />
+        <img src="node.png" />
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="title">Position</div>
+    <div class="grid">
+      <div class="black"></div><div class="yellow"></div><div class="black"></div><div class="yellow"></div><div class="black"></div><div class="yellow"></div>
+      <div class="yellow"></div><div class="black"></div><div class="yellow"></div><div class="black"></div><div class="yellow"></div><div class="black"></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="title">Position: relative / absolute</div>
+    <div class="relative-demo"></div>
+    <div class="tech-icons">
+      <span>HTML</span><span>CSS</span><span>JS</span><span>GITHUB</span><span>REACT JS</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="title">Position, z-index</div>
+    <div class="circle-box">
+      <div class="circle c-red"></div>
+      <div class="circle c-green"></div>
+      <div class="circle c-blue"></div>
+    </div>
+  </div>
+
+</body>
+</html>

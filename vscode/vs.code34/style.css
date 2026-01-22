@@ -1,0 +1,49 @@
+@media(max-with: 760px){
+    .head h1{
+        font-size: 40px;
+    }
+    .content{
+        flex-wrap: wrap;
+    }
+    .content--aside{
+        width: 40%;
+    }
+    .content--main{
+        width: 60%;
+    }
+    .content--sidebar{
+        width: 100%;
+    }
+}
+
+@media(max-with: 500px){
+    .head{
+        flex-direction: row;
+    }
+    .head--nav a{
+        display: none;
+    }
+    .head--logo{
+        width: 70%;
+        text-align: center;
+        margin-left: 100px;
+    }
+    .head--nav--icon{
+        display: block;
+        width: 30%;
+        padding-top: 20px;
+    }
+    .content{
+        flex-wrap: wrap;
+    }
+    .content--aside{
+        width: 100%;
+    }
+    .content--main{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .content--sidebar{
+        width: 100%;
+    }
+}

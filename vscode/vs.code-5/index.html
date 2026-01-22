@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", Arial, sans-serif;
+}
+
+
+header {
+    width: 100%;
+    padding: 40px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 40px;
+    font-weight: 700;
+    color: #2a4b78;
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: gray;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+nav ul li a:hover {
+    color: gray;
+}
+
+.hero {
+    display: flex;
+    width: 100%;
+    padding: 100px 80px;
+    gap: 120px;
+
+}
+
+.hero img {
+    width: 40%;
+    height: auto;
+    margin-top: -90px;
+}
+
+.hero-content {
+    max-width: 520px;
+}
+
+.hero-content h1 {
+    align-items: end;
+    font-size: 56px;
+    font-weight: 100px;
+    margin-bottom: 80px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    color: #6d6d6d;
+    margin-bottom: 70px;
+    margin-top: 5px;
+}
+
+.button {
+    display: inline-block;
+    background: #0e3d80;
+    color: #fff;
+    padding: 20px 20px;
+    font-size: 12px;
+    border-radius: 2px;
+    text-decoration: none;
+    font-weight: 200;
+    transition: .2s;
+}
+
+.button:hover {
+    background: #ffffff;
+    color: #000;
+}
+.img-1{
+    width: 60px;
+}
+.li-1{
+    color: rgb(37, 37, 167);
+}
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div>
+            <img class="img-1" src="WD.png" alt="">
+        </div>
+        <nav class="nav ul li a">
+            <ul>
+                <li class="li-1">ГЛАВНАЯ</li>
+                <li>ОБ РАБОТЕ</li>
+                <li>РАБОТЫ</li>
+                <li>ПРОЦЕСС</li>
+                <li>КОНТАКТЫ</li>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <div class="hero ">
+            <img src="Frame (2).png" alt="" class="hero img">
+            <div class="hero-content">
+                 <h1 class="hero-content h1">Дизайн и верстка</h1>
+            <p class="hero-content p">Lorem Ipsum - это текст-"рыба", часто используемый в печати и вэб-дизайне. Lorem Ipsum является стандартной "рыбой" для текстов на латинице с начала XVI века.</p>
+            <button class="button">НАПИСАТЬ МНЕ</button>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .box-content{
+            width: 200px;
+            height: 200px;
+            background-color: green;
+            transform: translateY(50px);
+        }
+        .box-content:hover{
+            transform: translate(100px, 50px);
+            transition: all 1.5s;
+        }
+        .box-content-1{
+            width: 100px;
+            height: 100px;
+            background-color: yellow;
+            transform: translate(500px, 80px);
+        }
+        .box-content-1:hover{
+            transform: scale(3);
+            transition: all 2s;
+        }
+        .box-content-2{
+            width: 150px;
+            height: 150px;
+            background-color: blue;
+            transform: translate(50px, 50px);
+        }
+        .box-content-2:hover{
+            transform: skew(3);
+            transition: all 1.5s;
+        }
+    </style>
+</head>
+<body>
+    <div class="box-content"></div>
+    <div class="box-content-1"></div>
+    <div class="box-content-2"></div>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: orange;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding-top: 30px;
+        }
+        .ramka{
+            margin-top: 100px;
+            width: 300px;
+            height: 300px;
+            border-radius: 40px;
+            position: relative;
+            transform: rotate(60deg);
+            background-color: white;
+            animation: rotate 5s infinite linear;
+        }
+        .med{
+            position: absolute;
+            top: 40px;
+            left: 660px;
+            margin-top: 100px;
+            margin-left: 80px;
+        }
+        @keyframes rotate{
+
+            0%{
+                transform: rotate(0deg);
+            }
+            100%{
+                transform: rotate(360deg);
+            }
+        }
+        .asal-ari{
+            animation: ari 2s infinite ease alternate;
+            position: absolute;
+            top: 20px;
+        }
+        .asal-ari-2{
+            animation: ari 1s infinite ease-in alternate;
+            position: absolute;
+            top: 150px;
+        }
+        .asal-ari-3{
+            animation: ari 3s infinite linear alternate;
+            position: absolute;
+            top: 100px;
+            left: 600px;
+        }
+        .asal-ari-4{
+            animation: 6s infinite ease-in-out alternate;
+            position: absolute;
+            top: 100px;
+        }
+        @keyframes ari{
+            0%{
+                transform: translateX(0px);
+            }
+            25%{
+                transform: translateX(10px);
+            }
+            50%{
+                transform: translateY(30px);
+            }
+            75%{
+                transform: translateY(75px);
+            }
+            90%{
+                transform: translateX(50px);
+            }
+            100%{
+                transform: translateY(60px);
+            }
+        }
+    </style>
+</head>
+<body>
+      <div class="ramka">
+    </div>
+    <img class="med" src="01.png" alt="" width="200">
+    <img class="asal-ari" src="./18030479-removebg 1.png" alt="" width="100">
+    <img class="asal-ari-2" src="./18030479-removebg 1.png" alt="" width="100">
+    <img class="asal-ari-3" src="./18030479-removebg 1.png" alt="" width="100">
+    <img class="asal-ari-4" src="./18030479-removebg 1.png" alt="" width="100">
+</body>
+</html>

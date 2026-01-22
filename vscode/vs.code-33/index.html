@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Page</title>
+    <style>
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.head {
+  display: flex;
+  background-color: rgb(22, 22, 170);
+  color: white;
+  padding: 10px;
+  min-height: 9vh;
+}
+
+.head .head--logo {
+  width: 50%;
+  text-align: center;
+  align-content: center;
+}
+
+.head .head--nav {
+  display: flex;
+  width: 40%;
+  text-align: center;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.head .head--nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.head--nav--icon {
+  width: 10%;
+  display: none;
+}
+
+.content {
+  display: flex;
+  margin: 10px 50px;
+  min-height: 80vh;
+}
+
+.content--aside {
+  width: 20%;
+  color: white;
+  padding: 20px;
+}
+
+.content--aside h3 {
+  background-color: rgb(22, 22, 170);
+  margin: 10px 0;
+  padding: 20px;
+}
+
+.content .content--main {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.content .content--main h1 {
+  color: rgb(22, 22, 170);
+  font-size: 35px;
+}
+
+.content .content--sidebar {
+  background-color: rgb(22, 22, 170);
+  color: white;
+  height: 340px;
+  padding: 15px 10px 5px;
+  font-size: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  text-align: center;
+}
+
+.content .content--sidebar h3,
+h4 {
+  align-content: space-around;
+}
+
+.foot {
+  background-color: rgb(22, 22, 170);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  min-height: 9vh;
+  align-content: center;
+}
+@media(max-with: 760px){
+    .head h1{
+        font-size: 40px;
+    }
+    .content{
+        flex-wrap: wrap;
+    }
+    .content--aside{
+        width: 40%;
+    }
+    .content--main{
+        width: 60%;
+    }
+    .content--sidebar{
+        width: 100%;
+    }
+}
+
+@media(max-with: 500px){
+    .head{
+        flex-direction: row;
+    }
+    .head--nav a{
+        display: none;
+    }
+    .head--logo{
+        width: 70%;
+        text-align: center;
+        margin-left: 100px;
+    }
+    .head--nav--icon{
+        display: block;
+        width: 30%;
+        padding-top: 20px;
+    }
+    .content{
+        flex-wrap: wrap;
+    }
+    .content--aside{
+        width: 100%;
+    }
+    .content--main{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .content--sidebar{
+        width: 100%;
+    }
+}
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="head">
+        <div class="head--logo">
+          <h1>Dasturlash</h1>
+        </div>
+        <div class="head--nav">
+          <a href="#">Asosiy</a>
+          <a href="#">Biz haqimizda</a>
+          <a href="#">Xizmatlar</a>
+          <a href="#">Aloqa</a>
+          <a href="#">Savol&Javob</a>
+        </div>
+        <div class="head--nav--icon">
+          <i class="fa-solid fa-bars" style="color: #ffffff"></i>
+        </div>
+      </div>
+    </header>
+    <section>
+      <div class="content">
+        <div class="content--aside">
+          <h3>Web Dasturlash</h3>
+          <h3>Mobil Dasturlash</h3>
+          <h3>Detskop Programming</h3>
+          <h3>GameDev</h3>
+          <h3>Data Science</h3>
+          <h3>Kiber Havfsizlik</h3>
+        </div>
+        <div class="content--main">
+          <h1>Web Dasturlashda</h1>
+          <p>
+            Ishlatiladigan eng ommabop dasturlash tillari: JavaScript, Phyton,
+            Php hisoplanadi.(Hamda boshqa turlari bor: Golang, Ruby). Va
+            bulardan avval HTML hamda CSS ni bilishingiz sizga zarar qilmaydi.
+          </p>
+          <h1>Mobile Dasturlash</h1>
+          <p>
+            Asosiy 2 turga Android hamda Ios ga bo'linadi: Android uchun Java,
+            Ios uchun Swift dasturlash tili eng ommaboplari xisoplanadi.
+          </p>
+          <h1>Detskop programming</h1>
+          <p>
+            Uchun eng ommabop dasturlash tillari C#, Java va C++ dasturlash
+            tillari.
+          </p>
+          <h1>Detskop programming</h1>
+          <p>
+            Uchun eng ommabop dasturlash tillari C#, Java va C++ dasturlash
+            tillari.
+          </p>
+          <h1>GameDev</h1>
+          <p>Uchun esa C++ eng ommabop dasturlash tili hisoplanadi.</p>
+        </div>
+        <div class="content--sidebar">
+          <h3>Web Dasturlashda</h3>
+          <h4>Frontend Beckend</h4>
+          <h3>Mobile Dasturlashda</h3>
+          <h4>Android Apple Ios</h4>
+          <h3>Detskop programming</h3>
+          <h4>Windows, Mac Os, Linux</h4>
+          <h3>GameDev</h3>
+          <h4>Unit</h4>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="foot">
+        <h4>Yaxshi Dasturchi bo'lish uchun ko'proq amaliyot qilish kerak.</h4>
+      </div>
+    </footer>
+  </body>
+</html>

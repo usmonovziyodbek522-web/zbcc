@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    display: flex;
+    margin-top: 200px;
+    align-items: center;
+    justify-content: center;    
+    gap: 100px;
+}
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    animation: harakat;
+    animation-duration: 4  s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    position: relative;
+}
+@keyframes harakat{
+    0%{
+        background-color: red; 
+        transform: rotate(0deg);
+    }
+    25%{
+       
+        background-color: blue;
+
+    }
+    50%{
+    background-color: yellow;
+
+    }
+    75%{
+     background-color: green;
+    }
+    100%{
+     background-color: pink;
+      transform: rotate(360deg);
+    }
+}
+.mn-box{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    animation: ali;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    position: relative;
+}
+@keyframes ali{
+    0%{
+        background-color: red;
+        transform: rotate(0deg);
+    }
+    25%{
+        background-color: blue;
+    }
+    50%{
+    background-color: yellow;
+
+    }
+    75%{
+     background-color: green;
+    }
+    100%{
+     background-color: pink;
+     transform: rotate(360deg);
+
+    }
+}
+.bm-box{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    animation: animat;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    position: relative;
+}
+@keyframes animat{
+    0%{
+        background-color: red;
+        transform: rotate(0deg);
+    }
+    25%{
+        background-color: blue;
+
+    }
+    50%{
+    background-color: yellow;
+
+    }
+    75%{
+     background-color: green;
+    }
+    100%{
+     background-color: pink;
+     transform: rotate(360deg); 
+    }
+}
+    </style>
+</head>
+<body>
+    
+</body>
+</html>
